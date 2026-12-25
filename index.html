@@ -56,7 +56,7 @@ a{color:#142338}
  .rv.in{opacity:1;translate:0 0}
 }
 @media (max-width:760px) and (prefers-reduced-motion:reduce){.rv{opacity:1;translate:none;transition:none}}
-@media print{.mobile{display:none!important}.wrap{display:block!important;height:auto!important;padding:0!important}.page{width:794px;height:1123px;overflow:hidden}html,body{margin:0;height:auto}}
+@media print{.mobile{display:none!important}.wrap{display:block!important;height:auto!important;padding:0!important}.page{width:794px;height:auto;overflow:visible}html,body{margin:0;height:auto}}
 </style>
 </head>
 <body>
@@ -76,7 +76,7 @@ a{color:#142338}
 <section><h2 class="rv"><i style="background:#9B1B30"></i>Education</h2><p class="rv"><b>London School of Economics</b> — MSc International Political Economy, Merit, 2012-13</p><p class="rv"><b>University of Warwick</b> — BSc Economics, Politics &amp; International Studies, First Class Honours, 2007-10</p></section>
 </main>
 <div class="wrap"><div class="page" id="pg">
-<div style="width: 794px; height: 1123px; box-sizing: border-box; background: #F6F7F9; color: #142338; font-family: Inter, sans-serif; position: relative; overflow: hidden; padding: 34px 36px 28px">
+<div style="width: 794px; min-height: 1123px; box-sizing: border-box; background: #F6F7F9; color: #142338; font-family: Inter, sans-serif; position: relative; overflow: hidden; padding: 34px 36px 28px">
 
   <div aria-hidden="true" style="position: absolute; top: 40px; right: 40px; width: 250px; height: 210px; background: #F5DF4D; border-radius: 6px; transform: rotate(-6deg)"></div>
   <div aria-hidden="true" style="position: absolute; top: 58px; right: 66px; width: 250px; height: 210px; background: #5487A4; border-radius: 6px; transform: rotate(3deg)"></div>
@@ -184,8 +184,8 @@ a{color:#142338}
 </div>
 </div></div>
 <script>
-function fit(){var pg=document.getElementById('pg');var s=Math.min(1,(window.innerWidth-16)/794);pg.style.transform='scale('+s+')';pg.parentNode.style.height=(1123*s+48)+'px';}
-window.addEventListener('resize',fit);fit();
+function fit(){var pg=document.getElementById('pg');var s=Math.min(1,(window.innerWidth-16)/794);var h=Math.max(1123,pg.offsetHeight);pg.style.transform='scale('+s+')';pg.parentNode.style.height=(h*s+48)+'px';}
+window.addEventListener('resize',fit);window.addEventListener('load',fit);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);fit();
 </script>
 <script>
 (function(){
